@@ -4,8 +4,8 @@ Besides the operators, functions, variables, objects and arrays that are support
 - [Use](Use)
 - [Work with expressions](Work_With_Expressions)
 - Operators
- - [Arithmetic](Operators_Arithmetic)
- - [Assignment](Operators_Assignment)
+-- [Arithmetic](Operators_Arithmetic)
+-- [Assignment](Operators_Assignment)
  - [Comparison](Operators_Comparison)
  - [Logical](Operators_Logical)
  - [Bitwise](Operators_Bitwise)
