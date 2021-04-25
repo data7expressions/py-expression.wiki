@@ -1,6 +1,6 @@
 It allows to extend the model by adding or overwriting enums, functions and operators
 
-# Add Enum
+## Add Enum
 To add an enum to the model the method addEnum is used, this method can add an enum from a dictionary or from a class derived from Enum 
 
 Parameters:
@@ -8,7 +8,7 @@ Parameters:
 - source: dictionary or class derived from Enum 
 
 
-## Add enum from dictionary 
+### Add enum from dictionary 
 
 Example:
 ```python
@@ -35,7 +35,7 @@ print(exp.solve('ColorConversion.GRAY2BGR'))
 | 'ColorConversion.GRAY2BGR' | 8 
 
 
-## Add enum from enum derived class
+### Add enum from enum derived class
 
 Example:
 ```python
@@ -62,7 +62,7 @@ print(exp.solve('Color.GREEN'))
 
 
 
-# Add Function
+## Add Function
 To add a function to the model, the addFunction method is used, this method adds a function from one created. 
 
 Parameters:
@@ -89,7 +89,7 @@ exp.addFunction('cvtColor',cv.cvtColor)
 exp.addFunction('cvCanny',cvCanny)
 ```
 
-# Add or override Operator
+## Add or override Operator
 To add or overwrite an operator to the model, the addOperator method is used, this method adds an Operator from a class derived from Operator. 
 
 Parameters:
