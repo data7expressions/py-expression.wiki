@@ -14,7 +14,7 @@ serialized = exp.serialize(operand)
 print(serialized)
 ```
 Result:
-```js
+```json
 {
     "n": "block",
     "t": "Block",
