@@ -2,9 +2,9 @@ Py-expression is an extensible expression evaluator and parser.
 Besides the operators, functions, variables, objects and arrays that are supported; it is possible to extend it with your own functions, operators, etc.
 
 
-# Use 
+## Use 
 
-## Exp
+### Exp
 Exp is the main class of the library that contains the methods to parse, evaluate, get info of expression, etc . In order to use the library you need to create an instance of this class:
 
 ```python
@@ -12,7 +12,7 @@ from py_expression.core import Exp
 exp = Exp()
 ```
 
-## Parse
+### Parse
 
 ```python
 from py_expression.core import Exp
@@ -20,7 +20,7 @@ exp = Exp()
 operand =exp.parse('a+4')
 ```
 
-## Eval
+### Eval
 
 ```python
 from py_expression.core import Exp
@@ -45,7 +45,7 @@ exp = Exp()
 result =exp.parse('a+4').eval({"a":2})
 ```
 
-## Work with expressions
+### Work with expressions
 
 reuse the parsed expression:
 ```python
@@ -78,20 +78,20 @@ print(resutl2)
 ```
  
 
-# Operators
+## Operators
 - [Arithmetic](Operators_Arithmetic)
 - [Assignment](Operators_Assignment)
 - [Comparison](Operators_Comparison)
 - [Logical](Operators_Logical)
 - [Bitwise](Operators_Bitwise)
 
-# Types
+## Types
 - [Objects](Types_Objects)
 - [Arrays](Types_Arrays)
 - [Strings](Types_Strings)
 - [Enums](Types_Enums)
 
-# Functions
+## Functions
 - [Math](Functions_Math)
 - [String](Functions_String)
 
