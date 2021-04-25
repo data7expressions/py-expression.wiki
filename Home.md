@@ -94,5 +94,6 @@ print(resutl2)
 ## Functions
 - [Math](Functions_Math)
 - [String](Functions_String)
+- [Array](Functions_Array)
 
 
