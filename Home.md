@@ -1,15 +1,14 @@
 Py-expression is an extensible expression evaluator and parser.
 Besides the operators, functions, variables, objects and arrays that are supported; it is possible to extend it with your own functions, operators, etc.
 
-[Use](Use)
-[Work with expressions](Work_With_Expressions)
-
-## Operators
-- [Arithmetic](Operators_Arithmetic)
-- [Assignment](Operators_Assignment)
-- [Comparison](Operators_Comparison)
-- [Logical](Operators_Logical)
-- [Bitwise](Operators_Bitwise)
+- [Use](Use)
+- [Work with expressions](Work_With_Expressions)
+- Operators
+ - [Arithmetic](Operators_Arithmetic)
+ - [Assignment](Operators_Assignment)
+ - [Comparison](Operators_Comparison)
+ - [Logical](Operators_Logical)
+ - [Bitwise](Operators_Bitwise)
 
 ## Types
 - [Objects](Types_Objects)
